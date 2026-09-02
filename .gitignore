@@ -1,0 +1,31 @@
+# TicketTrade — local development ignores
+.opencode/
+.pi/
+
+# PHP
+*.log
+*.cache
+
+# Composer
+/vendor/
+composer.lock
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local env
+.env
+.env.local
+
+# Test artefacts
+*.html~
+
+# Runtime
+/storage/
+/tmp/
+
+# Local app
+**/leaderboard (1).html
